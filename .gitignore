@@ -32,3 +32,6 @@ logs/
 # Local Python environment and Phase 3 outputs
 .venv/
 results/
+
+# personal notes, kept local only
+/PROJECT_RESULTS.md
